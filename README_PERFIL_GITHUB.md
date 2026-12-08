@@ -8,7 +8,7 @@
   <a href="https://wa.me/59173144963?text=Hola%20Hebert%2C%20tengo%20un%20proyecto%20y%20me%20gustar%C3%ADa%20hablar%20contigo." target="_blank">
     <img src="https://img.shields.io/badge/WHATSAPP-%2325D366.svg?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
-  <a href="mailto:suarezburgoshebert@gmail.com" target="_blank">
+  <a href="mailto:hebertsb08@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/EMAIL-%230078D4.svg?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" />
   </a>
   <a href="https://hebertsb.github.io/" target="_blank">
@@ -59,6 +59,7 @@ Soy estudiante de último semestre de Ingeniería Informática y Docente Técnic
   <img src="https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/mongodb-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
 </p>
 
 ### 🌐 Redes & Telecomunicaciones
@@ -76,5 +77,5 @@ Soy estudiante de último semestre de Ingeniería Informática y Docente Técnic
 Si tienes una propuesta de proyecto, quieres cotizar un servicio de desarrollo/redes, o simplemente quieres charlar de tecnología, escríbeme:
 
 *   **📱 WhatsApp:** [¡Chatea conmigo directamente!](https://wa.me/59173144963?text=Hola%20Hebert%2C%20vi%20tu%20perfil%20de%20GitHub%20y%20me%20gustar%C3%ADa%20hablar%20contigo.)
-*   **📧 Correo Electrónico:** suarezburgoshebert@gmail.com
+*   **📧 Correo Electrónico:** hebertsb08@gmail.com
 *   **📍 Ubicación:** Santa Cruz de la Sierra, Bolivia
