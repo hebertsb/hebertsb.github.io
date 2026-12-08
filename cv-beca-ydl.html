@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV — Hebert Suárez Burgos | Beca YDL Fellow 2026–2027</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0B192C;
+            --navy-soft: #132844;
+            --accent: #0EA5E9;
+            --accent-dark: #0369A1;
+            --gold: #D97706;
+            --gold-soft: #FEF3C7;
+            --text: #1E293B;
+            --text-muted: #475569;
+            --border: #E2E8F0;
+            --bg-page: #0F172A;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: var(--bg-page);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: var(--text);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 24px 16px 48px;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        /* ── Floating toolbar (screen only) ── */
+        .toolbar {
+            width: 215.9mm;
+            max-width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(15, 23, 42, 0.9);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            border-radius: 12px;
+            padding: 12px 18px;
+            margin-bottom: 18px;
+            color: #E2E8F0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+        }
+        .toolbar-info {
+            font-size: 13px;
+            color: #94A3B8;
+        }
+        .toolbar-info strong {
+            color: #F8FAFC;
+        }
+        .toolbar-actions {
+            display: flex;
+            gap: 10px;
+        }
+        .btn {
+            font-family: 'Inter', sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            border: none;
+            transition: all 0.2s;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #0EA5E9, #0284C7);
+            color: #FFFFFF;
+        }
+        .btn-primary:hover {
+            filter: brightness(1.1);
+            transform: translateY(-1px);
+        }
+        .btn-secondary {
+            background: rgba(255,255,255,0.08);
+            color: #E2E8F0;
+            border: 1px solid rgba(255,255,255,0.15);
+        }
+        .btn-secondary:hover {
+            background: rgba(255,255,255,0.14);
+        }
+
+        /* ── Exact Letter Page (8.5in x 11in = 215.9mm x 279.4mm) ── */
+        .page {
+            width: 215.9mm;
+            height: 279.4mm;
+            background: #FFFFFF;
+            display: grid;
+            grid-template-columns: 71mm 1fr;
+            overflow: hidden;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
+            position: relative;
+        }
+
+        /* ── Left Sidebar ── */
+        .sidebar {
+            background: linear-gradient(180deg, var(--navy) 0%, #0F233D 100%);
+            color: #E2E8F0;
+            padding: 18px 16px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 13px;
+            position: relative;
+        }
+
+        .sidebar::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 3px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--accent) 0%, #38BDF8 50%, var(--gold) 100%);
+        }
+
+        .photo-wrap {
+            display: flex;
+            justify-content: center;
+            margin-top: 2px;
+            margin-bottom: 2px;
+        }
+
+        .photo-ring {
+            width: 112px;
+            height: 112px;
+            border-radius: 50%;
+            padding: 3px;
+            background: linear-gradient(135deg, #38BDF8, #0EA5E9 60%, #F59E0B);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+        }
+
+        .photo-ring img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center top;
+            display: block;
+            border: 2.5px solid var(--navy);
+            background: #1E293B;
+        }
+
+        .side-section-title {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 9.8pt;
+            font-weight: 800;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #FFFFFF;
+            padding-bottom: 4px;
+            border-bottom: 1.5px solid rgba(56, 189, 248, 0.45);
+            margin-bottom: 7px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .side-section-title .bar-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--accent);
+            display: inline-block;
+        }
+
+        .contact-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .contact-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 7px;
+            font-size: 8.1pt;
+            line-height: 1.32;
+            color: #CBD5E1;
+            word-break: break-word;
+        }
+
+        .contact-list svg {
+            width: 12px;
+            height: 12px;
+            flex-shrink: 0;
+            margin-top: 2px;
+            color: #38BDF8;
+        }
+
+        .contact-list a {
+            color: #7DD3FC;
+            text-decoration: none;
+        }
+
+        .edu-item {
+            margin-bottom: 7px;
+        }
+        .edu-item:last-child {
+            margin-bottom: 0;
+        }
+        .edu-year {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 7.3pt;
+            color: #38BDF8;
+            font-weight: 500;
+            letter-spacing: 0.03em;
+        }
+        .edu-degree {
+            font-size: 8.6pt;
+            font-weight: 700;
+            color: #FFFFFF;
+            line-height: 1.25;
+            margin-top: 1px;
+        }
+        .edu-inst {
+            font-size: 7.7pt;
+            color: #94A3B8;
+            line-height: 1.3;
+            margin-top: 1px;
+        }
+
+        .skill-group {
+            margin-bottom: 7px;
+        }
+        .skill-group:last-child {
+            margin-bottom: 0;
+        }
+        .skill-group-label {
+            font-size: 7.6pt;
+            font-weight: 700;
+            color: #7DD3FC;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 4px;
+        }
+        .skill-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3.5px;
+        }
+        .skill-pill {
+            font-size: 7.3pt;
+            padding: 2px 6px;
+            border-radius: 4px;
+            background: rgba(56, 189, 248, 0.12);
+            border: 1px solid rgba(56, 189, 248, 0.28);
+            color: #E2E8F0;
+            line-height: 1.3;
+        }
+
+        .soft-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .soft-list li {
+            font-size: 7.9pt;
+            color: #CBD5E1;
+            padding-left: 11px;
+            position: relative;
+            line-height: 1.3;
+        }
+        .soft-list li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: #F59E0B;
+            font-size: 8pt;
+        }
+
+        .lang-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 8pt;
+            padding: 2.5px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+        .lang-row:last-child {
+            border-bottom: none;
+        }
+        .lang-name {
+            font-weight: 600;
+            color: #F1F5F9;
+        }
+        .lang-level {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 7.2pt;
+            color: #7DD3FC;
+        }
+
+        /* ── Right Main Content ── */
+        .main-col {
+            padding: 18px 20px 14px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 11px;
+            background: #FFFFFF;
+        }
+
+        .cv-header {
+            border-bottom: 2px solid var(--navy);
+            padding-bottom: 9px;
+            position: relative;
+        }
+        .cv-header::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 72px;
+            height: 2px;
+            background: var(--accent);
+        }
+
+        .cv-name {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 21pt;
+            font-weight: 800;
+            color: var(--navy);
+            letter-spacing: -0.02em;
+            line-height: 1.08;
+            text-transform: uppercase;
+        }
+        .cv-name span {
+            font-weight: 600;
+            color: var(--accent-dark);
+        }
+
+        .cv-role {
+            font-size: 8.1pt;
+            font-weight: 600;
+            color: var(--text-muted);
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            margin-top: 4px;
+            white-space: nowrap;
+        }
+
+        .main-section-title {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 9.8pt;
+            font-weight: 800;
+            color: var(--navy);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 6px;
+        }
+        .main-section-title::after {
+            content: '';
+            flex: 1;
+            height: 1.5px;
+            background: linear-gradient(90deg, var(--navy) 0%, #CBD5E1 60%, transparent 100%);
+        }
+
+        .profile-text {
+            font-size: 8.4pt;
+            line-height: 1.44;
+            color: #334155;
+            text-align: justify;
+        }
+        .profile-text strong {
+            color: var(--navy);
+        }
+
+        /* ── Timeline Component ── */
+        .timeline {
+            border-left: 1.5px solid #CBD5E1;
+            margin-left: 5px;
+            padding-left: 13px;
+            display: flex;
+            flex-direction: column;
+            gap: 7.5px;
+        }
+
+        .tl-item {
+            position: relative;
+        }
+        .tl-item::before {
+            content: '';
+            position: absolute;
+            left: -17.5px;
+            top: 4px;
+            width: 7.5px;
+            height: 7.5px;
+            border-radius: 50%;
+            background: var(--accent);
+            border: 1.5px solid #FFFFFF;
+            box-shadow: 0 0 0 1.5px var(--accent);
+        }
+        .tl-item.highlight::before {
+            background: var(--gold);
+            box-shadow: 0 0 0 1.5px var(--gold);
+        }
+
+        .tl-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 8px;
+        }
+        .tl-title {
+            font-size: 8.7pt;
+            font-weight: 700;
+            color: var(--navy);
+            line-height: 1.25;
+        }
+        .tl-date {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 7.2pt;
+            color: var(--accent-dark);
+            font-weight: 500;
+            white-space: nowrap;
+            background: #F0F9FF;
+            padding: 1px 6px;
+            border-radius: 4px;
+            border: 1px solid #BAE6FD;
+        }
+        .tl-item.highlight .tl-date {
+            color: #B45309;
+            background: #FFFBEB;
+            border-color: #FDE68A;
+        }
+        .tl-sub {
+            font-size: 7.8pt;
+            font-weight: 600;
+            color: #475569;
+            margin-top: 1px;
+        }
+        .tl-desc {
+            font-size: 7.9pt;
+            color: #475569;
+            line-height: 1.36;
+            margin-top: 2px;
+        }
+        .tl-bullets {
+            margin-top: 2.5px;
+            padding-left: 13px;
+            font-size: 7.9pt;
+            color: #475569;
+            line-height: 1.36;
+        }
+        .tl-bullets li {
+            margin-bottom: 1.5px;
+        }
+
+        /* ── Awards Grid ── */
+        .awards-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 5.5px;
+        }
+        .award-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            background: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-left: 3px solid var(--gold);
+            border-radius: 5px;
+            padding: 5.5px 9px;
+        }
+        .award-badge {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 7.2pt;
+            font-weight: 800;
+            color: #B45309;
+            background: #FEF3C7;
+            padding: 2px 6px;
+            border-radius: 4px;
+            white-space: nowrap;
+            margin-top: 1px;
+        }
+        .award-body {
+            font-size: 7.9pt;
+            line-height: 1.32;
+            color: #334155;
+        }
+        .award-body strong {
+            color: var(--navy);
+        }
+
+        .footer-ref {
+            margin-top: auto;
+            padding-top: 6px;
+            border-top: 1px dashed #CBD5E1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 7.4pt;
+            color: #64748B;
+        }
+        .footer-ref a {
+            color: var(--accent-dark);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        /* ── Print Styles (Exact 1 Page Letter) ── */
+        @page {
+            size: letter;
+            margin: 0;
+        }
+
+        @media print {
+            body {
+                background: #FFFFFF;
+                padding: 0;
+                margin: 0;
+            }
+            .toolbar {
+                display: none !important;
+            }
+            .page {
+                box-shadow: none;
+                width: 215.9mm;
+                height: 279.4mm;
+                margin: 0;
+                page-break-after: avoid;
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="toolbar">
+        <div class="toolbar-info">
+            <strong>CV 1 Hoja — Postulación Beca YDL Fellow 2026–2027</strong> · Tamaño Carta (Letter) listo para PDF
+        </div>
+        <div class="toolbar-actions">
+            <a href="index.html" class="btn btn-secondary">← Volver al Portafolio</a>
+            <button class="btn btn-primary" onclick="window.print()">🖨️ Guardar como PDF (1 Hoja)</button>
+        </div>
+    </div>
+
+    <div class="page">
+        <!-- ═══════════ LEFT SIDEBAR ═══════════ -->
+        <aside class="sidebar">
+            <div class="photo-wrap">
+                <div class="photo-ring">
+                    <img src="img/foto.jpg" alt="Hebert Suárez Burgos">
+                </div>
+            </div>
+
+            <div>
+                <h2 class="side-section-title"><span class="bar-dot"></span>Contacto</h2>
+                <ul class="contact-list">
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        <span>+591 73144963 / 73655782</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        <span>suarezburgoshebert@gmail.com</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span>Santa Cruz de la Sierra, Bolivia</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        <a href="https://hebertsb.github.io/" target="_blank">hebertsb.github.io</a>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                        <a href="https://github.com/hebertsb" target="_blank">github.com/hebertsb</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div>
+                <h2 class="side-section-title"><span class="bar-dot"></span>Formación Académica</h2>
+                <div class="edu-item">
+                    <div class="edu-year">EN CURSO · ÚLTIMO SEMESTRE</div>
+                    <div class="edu-degree">Ingeniería Informática</div>
+                    <div class="edu-inst">Universidad Autónoma Gabriel René Moreno (UAGRM) — FICCT</div>
+                </div>
+                <div class="edu-item">
+                    <div class="edu-year">2011 · TÉCNICO</div>
+                    <div class="edu-degree">Operador de Computadoras</div>
+                    <div class="edu-inst">Instituto Técnico Alembert Bolivia (IPTABOL)</div>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="side-section-title"><span class="bar-dot"></span>Stack Técnico</h2>
+                <div class="skill-group">
+                    <div class="skill-group-label">Desarrollo Full Stack & Mobile</div>
+                    <div class="skill-pills">
+                        <span class="skill-pill">React</span>
+                        <span class="skill-pill">NestJS</span>
+                        <span class="skill-pill">Spring Boot</span>
+                        <span class="skill-pill">Django</span>
+                        <span class="skill-pill">Laravel</span>
+                        <span class="skill-pill">Flutter</span>
+                        <span class="skill-pill">Python</span>
+                        <span class="skill-pill">TypeScript</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <div class="skill-group-label">Datos, Cloud & Redes</div>
+                    <div class="skill-pills">
+                        <span class="skill-pill">PostgreSQL</span>
+                        <span class="skill-pill">MySQL</span>
+                        <span class="skill-pill">MongoDB</span>
+                        <span class="skill-pill">Docker</span>
+                        <span class="skill-pill">IA Generativa</span>
+                        <span class="skill-pill">Fibra Óptica</span>
+                        <span class="skill-pill">MikroTik</span>
+                        <span class="skill-pill">Robótica</span>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="side-section-title"><span class="bar-dot"></span>Liderazgo & Soft Skills</h2>
+                <ul class="soft-list">
+                    <li>Liderazgo juvenil e impacto social</li>
+                    <li>Comunicación digital y oratoria</li>
+                    <li>Pensamiento crítico y docencia</li>
+                    <li>Gestión de proyectos e innovación</li>
+                </ul>
+            </div>
+
+            <div>
+                <h2 class="side-section-title"><span class="bar-dot"></span>Idiomas</h2>
+                <div class="lang-row"><span class="lang-name">Español</span><span class="lang-level">Nativo</span></div>
+                <div class="lang-row"><span class="lang-name">Inglés</span><span class="lang-level">Intermedio</span></div>
+                <div class="lang-row"><span class="lang-name">Quechua</span><span class="lang-level">Básico</span></div>
+            </div>
+        </aside>
+
+        <!-- ═══════════ RIGHT MAIN COLUMN ═══════════ -->
+        <main class="main-col">
+            <header class="cv-header">
+                <h1 class="cv-name">Hebert <span>Suárez Burgos</span></h1>
+                <p class="cv-role">Ingeniería Informática · Docente Técnico · Desarrollador Full Stack</p>
+            </header>
+
+            <!-- Perfil Profesional -->
+            <section>
+                <h2 class="main-section-title">Perfil Profesional</h2>
+                <p class="profile-text">
+                    Estudiante de último semestre de <strong>Ingeniería Informática (UAGRM)</strong> con más de <strong>3 años de experiencia como Docente Técnico</strong> formando jóvenes en programación, diseño, bases de datos y redes. Finalista del <strong>Aspire Leaders Program 2026</strong> (Aspire Institute / profesores de Harvard) y ganador del <strong>1.er Lugar en Expo Ciencia Emprende Santa Cruz 2026</strong>. Combino el desarrollo Full Stack, la inteligencia artificial y la infraestructura tecnológica con el <strong>liderazgo juvenil, el diálogo y la comunicación digital responsable</strong> para generar impacto educativo y social en mi comunidad.
+                </p>
+            </section>
+
+            <!-- Experiencia y Liderazgo -->
+            <section>
+                <h2 class="main-section-title">Experiencia y Liderazgo</h2>
+                <div class="timeline">
+                    <div class="tl-item">
+                        <div class="tl-head">
+                            <span class="tl-title">Docente Técnico de Computación, Diseño y Redes</span>
+                            <span class="tl-date">Ene 2023 – Presente</span>
+                        </div>
+                        <div class="tl-sub">Instituto San Pablo del Oriente · Santa Cruz</div>
+                        <ul class="tl-bullets">
+                            <li>Formación práctica de estudiantes en diseño de bases de datos (SQL Server, MySQL), redes, fibra óptica y herramientas de diseño digital.</li>
+                            <li>Acompañamiento pedagógico fomentando pensamiento crítico, uso ético de la tecnología y habilidades digitales para el empleo.</li>
+                        </ul>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-head">
+                            <span class="tl-title">Apoyo en Organización y Logística — Feria Facultativa FICCT</span>
+                            <span class="tl-date">Jul 2024</span>
+                        </div>
+                        <div class="tl-sub">Instituto de Investigación (IICCT) — UAGRM</div>
+                        <p class="tl-desc">Coordinación logística y organización de la feria científica estudiantil, facilitando espacios de diálogo, innovación y divulgación tecnológica.</p>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-head">
+                            <span class="tl-title">Prácticas Laborales — Centro de Procesamiento de Datos (CPD)</span>
+                            <span class="tl-date">Ago – Dic 2019</span>
+                        </div>
+                        <div class="tl-sub">Unidad de Posgrado, Facultad de Ciencias Agrícolas — UAGRM</div>
+                        <p class="tl-desc">Soporte técnico, mantenimiento de infraestructura informática y administración operativa del centro de datos.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Formación en Liderazgo, IA y Tecnología -->
+            <section>
+                <h2 class="main-section-title">Certificaciones Destacadas (Liderazgo, IA &amp; Tech)</h2>
+                <div class="timeline">
+                    <div class="tl-item highlight">
+                        <div class="tl-head">
+                            <span class="tl-title">2026 Aspire Leaders Program (40 horas)</span>
+                            <span class="tl-date">Dic 2026</span>
+                        </div>
+                        <div class="tl-sub">Aspire Institute (Fundado por profesores de Harvard Business School)</div>
+                        <p class="tl-desc">Finalista entre 22,975 de 108,016 estudiantes aceptados (Cohorte 4). Liderazgo global, pensamiento crítico, comunicación efectiva e impacto comunitario.</p>
+                    </div>
+                    <div class="tl-item highlight">
+                        <div class="tl-head">
+                            <span class="tl-title">Liderando con Inteligencia Artificial (12 horas)</span>
+                            <span class="tl-date">Nov 2026</span>
+                        </div>
+                        <div class="tl-sub">Vital Dignity Academy (Canadá) · GAD Santa Cruz · Acreditado Doctrina Qualitas</div>
+                        <p class="tl-desc">Certificado Universitario Internacional en liderazgo estratégico y aplicación responsable de la Inteligencia Artificial.</p>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-head">
+                            <span class="tl-title">Introduction to Generative AI — Art of the Possible</span>
+                            <span class="tl-date">May 2026</span>
+                        </div>
+                        <div class="tl-sub">AWS Training &amp; Certification</div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-head">
+                            <span class="tl-title">Diseño Gráfico y Producción Audiovisual (45 horas)</span>
+                            <span class="tl-date">Abr 2024</span>
+                        </div>
+                        <div class="tl-sub">UAGRM — Facultad Politécnica (CIFTT) · Comunicación visual y contenidos digitales</div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-head">
+                            <span class="tl-title">Especialista en Redes Última Milla HFC &amp; Fibra Óptica (24 horas)</span>
+                            <span class="tl-date">May 2022</span>
+                        </div>
+                        <div class="tl-sub">Fiberlinks Company (Avalado por S.I.B.) · + Liderazgo Empresarial y Cívico (2021)</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Premios y Reconocimientos -->
+            <section>
+                <h2 class="main-section-title">Premios y Reconocimientos</h2>
+                <div class="awards-grid">
+                    <div class="award-card">
+                        <span class="award-badge">1.° LUGAR · 2026</span>
+                        <div class="award-body">
+                            <strong>1.ª Expo Ciencia Emprende Santa Cruz 2026 (UAGRM — DEIS / DICIT):</strong> Distinción en modalidad Robótica con el proyecto <em>"Robot Jugador de Ajedrez"</em>.
+                        </div>
+                    </div>
+                    <div class="award-card">
+                        <span class="award-badge">2.° LUGAR · 2023 &amp; 2022</span>
+                        <div class="award-body">
+                            <strong>Feria Científica Facultativa FICCT (UAGRM):</strong> Proyectos <em>"Modelo Hipergeométrico"</em> (2023) y <em>"Sistema de Identificación Biométrico"</em> (2022).
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="footer-ref">
+                <span>Portafolio y certificaciones completas: <a href="https://hebertsb.github.io/" target="_blank">https://hebertsb.github.io/</a></span>
+                <span>Santa Cruz, Bolivia · Dic 2026</span>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
