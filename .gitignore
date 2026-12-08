@@ -1,6 +1,11 @@
 # Archivos pesados de trabajo y copias de seguridad
 Documento de suarezburgoshebert.docx
 
+# Documentos personales sensibles (no subir a GitHub)
+SUAREZ_HEBERT_CI.pdf
+WhatsApp Image*.jpeg
+WhatsApp Image*.jpg
+
 # Archivos del sistema
 .DS_Store
 Thumbs.db

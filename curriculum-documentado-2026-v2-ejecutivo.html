@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículum Documentado 2026 (Diseño Ejecutivo) — Hebert Suárez Burgos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green: #0F4C45;
+      --dark-green: #072E2A;
+      --sidebar-bg: #F1F5F4;
+      --soft-mint: #E6F2F0;
+      --text: #1E293B;
+      --muted: #475569;
+      --border: #CBD5E1;
+      --bg-page: #FFFFFF;
+      --bg-app: #E2E8F0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg-app);
+      color: var(--text);
+      line-height: 1.48;
+      padding: 68px 16px 40px;
+    }
+
+    .toolbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(7, 46, 42, 0.96);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.18);
+    }
+    .toolbar-title {
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+    .toolbar-title span {
+      color: #5EEAD4;
+      font-weight: 500;
+      margin-left: 8px;
+      font-size: 12px;
+    }
+    .toolbar-actions { display: flex; gap: 8px; }
+    .btn {
+      border: none;
+      border-radius: 6px;
+      padding: 7px 13px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .btn-primary { background: #0F766E; color: #fff; }
+    .btn-primary:hover { background: #115E59; }
+    .btn-ghost { background: rgba(255,255,255,0.14); color: #fff; }
+    .btn-ghost.active { background: #10B981; color: #fff; }
+
+    .page {
+      background: var(--bg-page);
+      margin: 0 auto 22px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.14);
+      position: relative;
+      overflow: hidden;
+    }
+    .page.portrait {
+      width: 215.9mm;
+      min-height: 279.4mm;
+      padding: 11mm 12mm;
+    }
+    .page.cert-page {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8mm 10mm;
+    }
+    .page.cert-page.landscape { width: 279.4mm; height: 215.9mm; }
+    .page.cert-page.portrait { width: 215.9mm; height: 279.4mm; }
+    .page.cert-page img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Executive 2-Column Layout */
+    .exec-grid {
+      display: grid;
+      grid-template-columns: 33% 1fr;
+      border-top: 4px solid var(--dark-green);
+      min-height: 256mm;
+    }
+    .sidebar {
+      background: var(--sidebar-bg);
+      padding: 16px 16px 18px;
+    }
+    .main {
+      padding: 14px 4px 14px 20px;
+    }
+
+    .photo-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+    .photo-wrap img {
+      width: 138px;
+      height: 138px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .side-title {
+      font-family: 'Merriweather', Georgia, serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--dark-green);
+      letter-spacing: 0.4px;
+      border-bottom: 1.5px solid var(--green);
+      padding-bottom: 3px;
+      margin: 14px 0 8px;
+    }
+    .side-title.first { margin-top: 4px; }
+    .side-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--green);
+      margin-top: 6px;
+    }
+    .side-val {
+      font-size: 11.5px;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .side-edu-title {
+      font-size: 11.8px;
+      font-weight: 700;
+      color: var(--dark-green);
+      margin-top: 6px;
+    }
+    .side-edu-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--green);
+      margin-bottom: 6px;
+    }
+
+    .name {
+      font-family: 'Merriweather', Georgia, serif;
+      font-size: 25px;
+      font-weight: 900;
+      color: var(--dark-green);
+      letter-spacing: 0.3px;
+      margin-bottom: 4px;
+    }
+    .subtitle {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--green);
+      margin-bottom: 12px;
+    }
+
+    .sec-title {
+      font-family: 'Merriweather', Georgia, serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--dark-green);
+      letter-spacing: 0.4px;
+      border-bottom: 1.8px solid var(--green);
+      padding-bottom: 3px;
+      margin: 14px 0 8px;
+    }
+    .sec-title.first { margin-top: 0; }
+
+    .perfil {
+      border-left: 3px solid var(--green);
+      padding-left: 11px;
+      font-size: 12px;
+      text-align: justify;
+      color: var(--text);
+    }
+
+    .entry { margin-bottom: 10px; }
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .entry-title {
+      font-size: 12.6px;
+      font-weight: 700;
+      color: var(--dark-green);
+    }
+    .entry-date {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--green);
+      white-space: nowrap;
+    }
+    .entry-org-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin: 1px 0 4px;
+    }
+    .entry-org {
+      font-size: 11.5px;
+      font-style: italic;
+      color: var(--muted);
+    }
+
+    .bullets { list-style: none; margin-left: 2px; }
+    .bullets li {
+      font-size: 12px;
+      padding-left: 13px;
+      position: relative;
+      margin-bottom: 3px;
+    }
+    .bullets li::before {
+      content: "•";
+      color: var(--green);
+      font-weight: 700;
+      position: absolute;
+      left: 0;
+    }
+
+    /* Page 2 */
+    .award-item {
+      border-left: 3px solid var(--green);
+      background: #F8FAFA;
+      padding: 6px 11px;
+      margin-bottom: 7px;
+      font-size: 12.2px;
+    }
+    .tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      background: var(--soft-mint);
+      color: var(--dark-green);
+      padding: 2px 6px;
+      border-radius: 3px;
+      margin-right: 6px;
+    }
+
+    .cert-list { list-style: none; }
+    .cert-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 12.2px;
+      padding: 5px 0;
+      border-bottom: 1px dotted var(--border);
+    }
+    .cert-list li:last-child { border-bottom: none; }
+    .c-dot { color: var(--green); font-weight: 700; margin-right: 6px; }
+
+    [contenteditable="true"] {
+      outline: 2px dashed rgba(15, 76, 69, 0.35);
+      outline-offset: 2px;
+    }
+
+    @page { size: letter portrait; margin: 0; }
+    @page landscapePage { size: letter landscape; margin: 0; }
+    @page portraitPage { size: letter portrait; margin: 0; }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none !important; }
+      .page { margin: 0; box-shadow: none; break-after: page; page-break-after: always; }
+      .page:last-child { break-after: auto; page-break-after: auto; }
+      .page.cert-page.landscape { page: landscapePage; }
+      .page.cert-page.portrait { page: portraitPage; }
+      * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div class="toolbar-title">
+      Currículum Documentado 2026 — Diseño 2 (Ejecutivo Verde Bosque)
+      <span>22 páginas (CV 2 pág. + 20 respaldos)</span>
+    </div>
+    <div class="toolbar-actions">
+      <button class="btn btn-ghost" id="editBtn" onclick="toggleEdit()">✏️ Modo Edición</button>
+      <button class="btn btn-primary" onclick="window.print()">🖨️ Imprimir / Guardar PDF</button>
+    </div>
+  </div>
+
+  <!-- PÁGINA 1: CV EJECUTIVO 2 COLUMNAS -->
+  <section class="page portrait" id="cv-page-1">
+    <div class="exec-grid">
+      <aside class="sidebar">
+        <div class="photo-wrap">
+          <img src="img/foto_circular_verde.png" alt="Hebert Suárez Burgos">
+        </div>
+
+        <h3 class="side-title first">CONTACTO</h3>
+        <div class="side-label">Ubicación</div>
+        <div class="side-val">Santa Cruz de la Sierra, Bolivia</div>
+        <div class="side-label">Teléfono</div>
+        <div class="side-val">+591 73144963 / 73655782</div>
+        <div class="side-label">Correo Electrónico</div>
+        <div class="side-val">hebertsb08@gmail.com</div>
+        <div class="side-label">Portafolio Web</div>
+        <div class="side-val">hebertsb.github.io</div>
+        <div class="side-label">GitHub</div>
+        <div class="side-val">github.com/hebertsb</div>
+
+        <h3 class="side-title">FORMACIÓN ACADÉMICA</h3>
+        <div class="side-edu-title">Ingeniería Informática</div>
+        <div class="side-val">Universidad Autónoma Gabriel René Moreno (UAGRM — FICCT)</div>
+        <div class="side-edu-badge">Último Semestre</div>
+
+        <div class="side-edu-title">Operador de Computadoras</div>
+        <div class="side-val">Instituto Técnico Alembert Bolivia (IPTABOL)</div>
+        <div class="side-edu-badge">Nivel Técnico</div>
+
+        <h3 class="side-title">HABILIDADES TÉCNICAS</h3>
+        <div class="side-label">Backend &amp; APIs</div>
+        <div class="side-val">NestJS · Spring Boot · Django · Laravel · Python · TypeScript</div>
+        <div class="side-label">Frontend &amp; Mobile</div>
+        <div class="side-val">React · Flutter (Android/iOS) · HTML5 · CSS3 · Figma</div>
+        <div class="side-label">Datos, Cloud, IA &amp; Automatización</div>
+        <div class="side-val">PostgreSQL · MySQL · SQL Server · MongoDB · Docker · Git/GitHub · n8n · IA Generativa · Robótica</div>
+        <div class="side-label">Seguridad Electrónica &amp; Redes</div>
+        <div class="side-val">Cámaras de Seguridad (CCTV/IP) · Cercas Eléctricas · Domótica · Fibra Óptica · Redes HFC · MikroTik · Cableado Estructurado</div>
+
+        <h3 class="side-title">IDIOMAS</h3>
+        <div class="side-val"><strong>Español:</strong> Nativo</div>
+        <div class="side-val"><strong>Inglés:</strong> Intermedio (B1)</div>
+        <div class="side-val"><strong>Quechua:</strong> Básico (UAGRM)</div>
+      </aside>
+
+      <main class="main">
+        <h1 class="name">HEBERT SUÁREZ BURGOS</h1>
+        <div class="subtitle">Ingeniería Informática (Último Semestre) · Full Stack, IA, Automatización &amp; Seguridad Electrónica</div>
+
+        <h2 class="sec-title">PERFIL PROFESIONAL</h2>
+        <p class="perfil">
+          Estudiante de último semestre de Ingeniería Informática (UAGRM) con más de 3 años de experiencia como Docente de Computación y Diseño Gráfico, además de trayectoria técnica independiente en instalación de cámaras de seguridad, cercas eléctricas, redes y automatización. Especializado en desarrollo Full Stack y Mobile (NestJS, Spring Boot, React, Flutter, Django, Laravel), automatización de flujos con n8n, inteligencia artificial generativa y robótica. Finalista internacional del Aspire Leaders Program 2026 y ganador del 1.er Lugar en Robótica en la 1.ª Expo Ciencia Emprende Santa Cruz 2026.
+        </p>
+
+        <h2 class="sec-title">EXPERIENCIA PROFESIONAL</h2>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-title">Docente de Computación y Diseño Gráfico</div>
+            <div class="entry-date">Ene 2023 – Jul 2026</div>
+          </div>
+          <div class="entry-org-row"><div class="entry-org">Instituto San Pablo del Oriente · Santa Cruz de la Sierra</div></div>
+          <ul class="bullets">
+            <li>Enseñanza práctica en computación, diseño gráfico, producción digital y ofimática avanzada.</li>
+            <li>Acompañamiento pedagógico a jóvenes fortaleciendo habilidades digitales, pensamiento crítico y uso ético de la tecnología.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-title">Técnico Independiente en Seguridad Electrónica, Redes y Automatización</div>
+          </div>
+          <div class="entry-org-row">
+            <div class="entry-org">Servicios Técnicos por Cuenta Propia · Santa Cruz de la Sierra</div>
+            <div class="entry-date">2021 – Presente</div>
+          </div>
+          <ul class="bullets">
+            <li>Instalación, configuración y mantenimiento de sistemas de cámaras de seguridad (CCTV/IP) y cercas eléctricas residenciales y comerciales.</li>
+            <li>Implementación de soluciones de automatización, domótica, cableado estructurado y redes para clientes particulares y pequeños negocios.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-title">Apoyo en Organización y Logística — Feria FICCT</div>
+          </div>
+          <div class="entry-org-row">
+            <div class="entry-org">Instituto de Investigación (IICCT) — UAGRM</div>
+            <div class="entry-date">Jul 2024</div>
+          </div>
+          <ul class="bullets">
+            <li>Coordinación logística y apoyo operativo en la feria científica estudiantil, promoviendo innovación y divulgación tecnológica.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-title">Prácticas Laborales — Centro de Procesamiento (CPD)</div>
+          </div>
+          <div class="entry-org-row">
+            <div class="entry-org">Unidad de Posgrado, Facultad de Ciencias Agrícolas — UAGRM</div>
+            <div class="entry-date">Ago – Dic 2019</div>
+          </div>
+          <ul class="bullets">
+            <li>Soporte técnico, mantenimiento preventivo/correctivo de equipos, administración de archivo y operación del centro de procesamiento de datos.</li>
+          </ul>
+        </div>
+
+        <h2 class="sec-title">PROYECTOS DESTACADOS</h2>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-title">ChessIA — Robot Jugador de Ajedrez con IA y Visión</div>
+          </div>
+          <div class="entry-org-row">
+            <div class="entry-org">Proyecto Ganador · 1.ª Expo Ciencia Emprende Santa Cruz (UAGRM)</div>
+            <div class="entry-date">2026</div>
+          </div>
+          <ul class="bullets">
+            <li>Integración de brazo robótico, visión artificial, motor de inteligencia artificial e interfaz de control moderna.</li>
+            <li>Ganador del 1.er Lugar en Robótica representando a la carrera de Ingeniería Informática (FICCT — UAGRM).</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-title">Desarrollo Full Stack, Apps Móviles y Automatización</div>
+          </div>
+          <div class="entry-org-row">
+            <div class="entry-org">Portafolio Técnico · hebertsb.github.io · github.com/hebertsb</div>
+            <div class="entry-date">2023 – 2026</div>
+          </div>
+          <ul class="bullets">
+            <li>Sistemas web y APIs con NestJS, Spring Boot, Django, Laravel y React; apps móviles con Flutter; flujos con n8n, Docker e IA Generativa.</li>
+          </ul>
+        </div>
+      </main>
+    </div>
+  </section>
+
+  <!-- PÁGINA 2: PREMIOS Y CERTIFICACIONES -->
+  <section class="page portrait" id="cv-page-2">
+    <h2 class="sec-title first">PREMIOS, RECONOCIMIENTOS Y LOGROS</h2>
+    <div class="award-item"><span class="tag">1.º LUGAR · 2026</span><strong>1.ª Expo Ciencia Emprende Santa Cruz (UAGRM — DEIS/DICIT):</strong> Primer Lugar en modalidad Robótica con el proyecto "Robot Jugador de Ajedrez".</div>
+    <div class="award-item"><span class="tag">FINALISTA · 2026</span><strong>Aspire Leaders Program (Aspire Institute / Harvard):</strong> Finalista internacional entre 22,975 de 108,016 estudiantes aceptados globalmente (Cohorte 4).</div>
+    <div class="award-item"><span class="tag">DISTINCIÓN · 2024</span><strong>Feria Facultativa FICCT (UAGRM — IICCT):</strong> Reconocimiento por participación destacada en apoyo de organización y logística.</div>
+    <div class="award-item"><span class="tag">2.º LUGAR · 2023</span><strong>Feria Científica Facultativa FICCT (UAGRM):</strong> Segundo Lugar en categoría Intermedio con el proyecto "Modelo Hipergeométrico: Aproximación a la Probabilidad".</div>
+    <div class="award-item"><span class="tag">2.º LUGAR · 2022</span><strong>Feria Científica Facultativa FICCT (UAGRM):</strong> Segundo Lugar con el proyecto "Sistema de Identificación para Uso Biométrico".</div>
+    <div class="award-item"><span class="tag">EXPOSITOR · 2022</span><strong>Feria Científica Facultativa FICCT (UAGRM):</strong> Participación como expositor de proyecto de investigación académica ("Análisis e Interpretación de la Ley 1407").</div>
+
+    <h2 class="sec-title" style="margin-top:20px;">CERTIFICACIONES Y FORMACIÓN CONTINUA</h2>
+    <ul class="cert-list">
+      <li><span><span class="c-dot">•</span><strong>2026 Aspire Leaders Program (40 h)</strong> — Aspire Institute (Profesores de Harvard Business School)</span><span class="tag">Dic 2026</span></li>
+      <li><span><span class="c-dot">•</span><strong>Hacking Ético: de 0 a Hackear Aplicaciones (6 h)</strong> — BIG school · Ciberseguridad y Hacking Ético</span><span class="tag">Dic 2026</span></li>
+      <li><span><span class="c-dot">•</span><strong>Liderando con Inteligencia Artificial (12 h)</strong> — Vital Dignity Academy (Canadá) &amp; Doctrina Qualitas</span><span class="tag">Nov 2026</span></li>
+      <li><span><span class="c-dot">•</span><strong>II Congreso Académico IA LATAM 2026 (15 h · 2 CPE)</strong> — Comunidad IA LATAM / CICE-IA · Open Badges 3.0</span><span class="tag">Nov 2026</span></li>
+      <li><span><span class="c-dot">•</span><strong>Introduction to Generative AI — Art of the Possible</strong> — AWS Training &amp; Certification</span><span class="tag">May 2026</span></li>
+      <li><span><span class="c-dot">•</span><strong>Diseño Gráfico y Producción Audiovisual (45 h)</strong> — UAGRM — Facultad Politécnica (CIFTT)</span><span class="tag">Abr 2024</span></li>
+      <li><span><span class="c-dot">•</span><strong>Fundamentos de React Native</strong> — Universidad Simón I. Patiño (USIP — Escuela de Postgrado)</span><span class="tag">Jun 2022</span></li>
+      <li><span><span class="c-dot">•</span><strong>Especialista en Instalación de Red Última Milla HFC (24 h)</strong> — Fiberlinks Company &amp; SIB</span><span class="tag">May 2022</span></li>
+      <li><span><span class="c-dot">•</span><strong>Liderazgo Empresarial y Cívico (120 h)</strong> — UAGRM — Facultad de Ciencias Económicas y Empresariales</span><span class="tag">Sep 2021</span></li>
+      <li><span><span class="c-dot">•</span><strong>Microsoft Excel Nivel Avanzado — Desarrollo Docente</strong> — UAGRM — PROFE</span><span class="tag">Jun 2021</span></li>
+      <li><span><span class="c-dot">•</span><strong>Introducción a CCNA &amp; Redes Inalámbricas con MikroTik</strong> — TCP/IP &amp; Docentes UAGRM</span><span class="tag">Jun 2021</span></li>
+      <li><span><span class="c-dot">•</span><strong>Especialista en Redes de Fibra Óptica (16 h)</strong> — Unidad de Postgrado FICCT — UAGRM</span><span class="tag">Jul 2019</span></li>
+    </ul>
+  </section>
+
+  <!-- PÁGINAS 3–20: 18 CERTIFICADOS EN HOJA COMPLETA -->
+  <section class="page cert-page landscape">
+    <img src="img/certificados/01_expo_robotica_2026.jpg" alt="1.er Lugar — 1.ª Expo Ciencia Emprende Santa Cruz 2026 (Robótica)" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/02_aspire_2026.jpg" alt="Aspire Leaders Program 2026 — Aspire Institute (Harvard)" loading="lazy">
+  </section>
+  <section class="page cert-page portrait">
+    <img src="img/certificados/02b_aspire_acknowledgement_2026.jpg" alt="Carta Oficial de Reconocimiento — Aspire Institute (Finalista Internacional 2026)" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/06_liderando_ia_2026.jpg" alt="Liderando con Inteligencia Artificial (12 h) — Vital Dignity Academy & Doctrina Qualitas" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/06b_vital_dignity_scz_2026.jpg" alt="Liderando con Inteligencia Artificial — Vital Dignity Academy (Canadá) y Gobernación de Santa Cruz" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/08_hacking_etico_2026.jpg" alt="Hacking Ético: de 0 a Hackear Aplicaciones (6 h) — BIG school" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/09_aws_genai_2026.jpg" alt="Introduction to Generative AI — Art of the Possible — AWS Training & Certification" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/07_ia_latam_2026.jpg" alt="Diploma de Asistencia — II Congreso Académico IA LATAM 2026 (15 h · 2 CPE)" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/04_feria_org_2024.jpg" alt="Distinción Apoyo en Organización y Logística — Feria Facultativa FICCT 2024" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/10_diseno_audiovisual_2024.jpg" alt="Diseño Gráfico y Producción Audiovisual (45 h) — UAGRM Facultad Politécnica" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/03_feria_ficct_2023.jpg" alt="2.º Lugar — Feria Científica Facultativa FICCT 2023" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/05_feria_ficct_2022.jpg" alt="Expositor — Feria Científica Facultativa FICCT 2022" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/11_react_native_2022.jpg" alt="Fundamentos de React Native (5 h) — Universidad Simón I. Patiño" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/12_red_hfc_2022.jpg" alt="Especialista en Instalación de Red Última Milla HFC (24 h) — Fiberlinks & SIB" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/13_ccna_2021.jpg" alt="Introducción a CCNA (4 h) — TCP/IP & Docentes UAGRM" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/14_mikrotik_2021.jpg" alt="Redes Inalámbricas con MikroTik (4 h) — TCP/IP & Docentes UAGRM" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/15_liderazgo_civico_2021.jpg" alt="Liderazgo Empresarial y Cívico (120 h) — UAGRM FCEE" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/16_excel_avanzado_2021.jpg" alt="Microsoft Excel Nivel Avanzado — Desarrollo Docente UAGRM PROFE" loading="lazy">
+  </section>
+  <section class="page cert-page landscape">
+    <img src="img/certificados/17_fibra_optica_2019.jpg" alt="Especialista en Redes de Fibra Óptica (16 h) — Unidad de Postgrado FICCT UAGRM" loading="lazy">
+  </section>
+  <section class="page cert-page portrait">
+    <img src="img/certificados/18_practicas_cpd_2019.jpg" alt="Certificado de Prácticas Laborales — CPD Unidad de Posgrado FCA UAGRM" loading="lazy">
+  </section>
+
+  <script>
+    let editing = false;
+    function toggleEdit() {
+      editing = !editing;
+      document.getElementById('cv-page-1').contentEditable = editing;
+      document.getElementById('cv-page-2').contentEditable = editing;
+      const btn = document.getElementById('editBtn');
+      btn.classList.toggle('active', editing);
+      btn.textContent = editing ? '✅ Editando (clic para salir)' : '✏️ Modo Edición';
+    }
+  </script>
+</body>
+</html>
