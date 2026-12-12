@@ -201,6 +201,8 @@
                 </div>
             </div>
 
+            <div id="featured-projects-grid" class="repos-grid" style="margin-bottom: 2rem;"></div>
+
             <div class="portfolio-accordion">
                 <div class="accordion-header" onclick="togglePortfolio()">
                     <div class="accordion-title-wrapper">
@@ -465,10 +467,10 @@
                 .then(data => {
                     window.reposLoaded = true;
                     
-                    // Filtrar para ignorar el repositorio del portfolio y el del perfil
+                    // Filtrar para ignorar el repositorio del portfolio, perfil y el hub público OpenDev.lab
                     const filteredData = data.filter(repo => {
                         const nameLower = repo.name.toLowerCase();
-                        return nameLower !== 'hebertsb.github.io' && nameLower !== 'hebertsb';
+                        return nameLower !== 'hebertsb.github.io' && nameLower !== 'hebertsb' && nameLower !== 'opendev-lab-hub';
                     });
                     
                     status.textContent = 'Se encontraron ' + filteredData.length + ' repositorios públicos actualizados';
@@ -578,5 +580,28 @@
         });
     </script>
 
+    <script src="./featured_projects.js"></script>
+    <script>
+        (function renderFeaturedPortfolio() {
+            const container = document.getElementById('featured-projects-grid');
+            const items = window.FEATURED_PORTFOLIO_PROJECTS || [];
+            if (!container || !items.length) return;
+            container.innerHTML = items.map(function (p) {
+                const tags = (p.highlights || []).slice(0, 4).map(function (t) {
+                    return '<span class="repo-lang" style="font-size:0.74rem;padding:2px 8px;border-radius:999px;background:rgba(255,255,255,0.06);">' + t + '</span>';
+                }).join('');
+                return (
+                    '<a href="' + (p.repoUrl || p.primaryUrl) + '" target="_blank" rel="noopener noreferrer" class="repo-card" style="border-top: 3px solid ' + (p.accent || '#3b82f6') + ';">' +
+                        '<div class="repo-card-header" style="justify-content:space-between;width:100%;">' +
+                            '<h4 style="margin:0;">' + p.name + '</h4>' +
+                            '<span style="font-size:0.72rem;font-weight:700;padding:3px 9px;border-radius:999px;background:' + (p.accent || '#3b82f6') + '22;color:' + (p.accent || '#3b82f6') + ';">' + (p.badge || 'Open Source') + '</span>' +
+                        '</div>' +
+                        '<p class="repo-description">' + (p.description || p.tagline || '') + '</p>' +
+                        '<div class="repo-meta" style="flex-wrap:wrap;gap:6px;">' + tags + '</div>' +
+                    '</a>'
+                );
+            }).join('');
+        })();
+    </script>
 </body>
 </html>
