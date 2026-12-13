@@ -2,7 +2,7 @@ window.FEATURED_PORTFOLIO_PROJECTS = [
   {
     "id": "opendev-ui-studio",
     "name": "OpenDev UI Studio",
-    "badge": "v1.3.0",
+    "badge": "v1.4.0",
     "category": "ia",
     "tagline": "Suite Open Source multi-agente para interfaces con física viva y cero clichés de IA.",
     "description": "Plugin multi-agente (Antigravity, Claude Code, Codex, Cursor y Windsurf) con Esfera 3D, Dock elástico SVG, Láminas expansibles y 6 ambientes vivos.",
@@ -38,18 +38,19 @@ window.FEATURED_PORTFOLIO_PROJECTS = [
   {
     "id": "discoclaro",
     "name": "DiscoClaro",
-    "badge": "Open Source",
+    "badge": "v2.0.0",
     "category": "windows",
-    "tagline": "Descubrí qué llena tu SSD antes de quedarte sin espacio.",
-    "description": "Analizador de almacenamiento inteligente para Windows: mapa visual por categorías, crecimiento histórico de carpetas, salud S.M.A.R.T. de discos NVMe y detección segura de duplicados.",
+    "tagline": "Limpieza segura, salud NVMe y particiones en Windows, Mac y Linux.",
+    "description": "Suite Open Source multiplataforma de inteligencia de disco: 9 módulos con espacio oculto, crecimiento histórico, salud S.M.A.R.T. NVMe, íconos reales de programas, gestor visual de particiones y clonador DiscoDrop.",
     "highlights": [
+      "Win · Mac · Linux",
+      "Particiones + DiscoDrop",
       "Salud NVMe S.M.A.R.T.",
-      "Crecimiento histórico",
       "Limpieza segura"
     ],
     "accent": "#059669",
-    "primaryUrl": "https://github.com/hebertsb/discoclaro",
-    "primaryLabel": "Abrir en GitHub",
+    "primaryUrl": "https://github.com/hebertsb/discoclaro/releases/latest",
+    "primaryLabel": "Descargar v2.0.0",
     "repoUrl": "https://github.com/hebertsb/discoclaro#readme"
   },
   {
