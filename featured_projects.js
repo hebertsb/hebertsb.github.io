@@ -12,9 +12,9 @@ window.FEATURED_PORTFOLIO_PROJECTS = [
       "Compatible con React, Next.js, Vue, Angular, Astro y HTML"
     ],
     "accent": "#7C3AED",
-    "primaryUrl": "https://github.com/hebertsb/opendev-ui-studio",
+    "primaryUrl": "https://hebertsb.github.io/opendev-ui-studio/",
     "primaryLabel": "Abrir proyecto",
-    "repoUrl": "https://github.com/hebertsb/opendev-ui-studio"
+    "repoUrl": "https://hebertsb.github.io/opendev-ui-studio/"
   },
   {
     "id": "glass-island",
