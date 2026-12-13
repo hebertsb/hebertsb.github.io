@@ -2,7 +2,7 @@ window.FEATURED_PORTFOLIO_PROJECTS = [
   {
     "id": "opendev-ui-studio",
     "name": "OpenDev UI Studio",
-    "badge": "v1.1.0",
+    "badge": "v1.2.0",
     "category": "ia",
     "tagline": "Suite Open Source multi-agente para interfaces con física viva y cero clichés de IA.",
     "description": "Plugin multi-agente (Antigravity, Claude Code, Codex, Cursor y Windsurf) con Esfera 3D, Dock elástico SVG, Láminas expansibles y 6 ambientes vivos.",
