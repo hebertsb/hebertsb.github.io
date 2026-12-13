@@ -1,5 +1,20 @@
 window.FEATURED_PORTFOLIO_PROJECTS = [
   {
+    "id": "opendev-ui-studio",
+    "name": "Opendev Ui Studio",
+    "badge": "Open Source",
+    "category": "ia",
+    "tagline": "Suite Open Source multi-agente para diseñar interfaces con física viva, Esfera 3D y cero clichés de IA.",
+    "description": "Suite Open Source multi-agente para Antigravity, Claude Code, Codex CLI, Cursor y Windsurf (compatible con React, Next.js, Vue, Angular, Astro, Svelte y HTML). Incluye el Estilo #1 Chromatic Motion: 6 ambientes globales, 12 paletas vivas, Esfera 3D arrastrable, Dock elástico con cuerda SVG, Láminas horizontales expansibles, Campo magnético de flechas, video demos en loop e instalación en 1 comando.",
+    "highlights": [
+      "JavaScript"
+    ],
+    "accent": "#7C3AED",
+    "primaryUrl": "https://github.com/hebertsb/opendev-ui-studio",
+    "primaryLabel": "Abrir en GitHub",
+    "repoUrl": "https://github.com/hebertsb/opendev-ui-studio"
+  },
+  {
     "id": "glass-island",
     "name": "GlassIsland",
     "badge": "v2.0.0",
@@ -33,7 +48,7 @@ window.FEATURED_PORTFOLIO_PROJECTS = [
     "accent": "#059669",
     "primaryUrl": "https://github.com/hebertsb/discoclaro",
     "primaryLabel": "Abrir en GitHub",
-    "repoUrl": "https://github.com/hebertsb/discoclaro"
+    "repoUrl": "https://github.com/hebertsb/discoclaro#readme"
   },
   {
     "id": "diagramas-uml-ea",
@@ -50,6 +65,6 @@ window.FEATURED_PORTFOLIO_PROJECTS = [
     "accent": "#F43F5E",
     "primaryUrl": "https://github.com/hebertsb/diagramas-uml-ea",
     "primaryLabel": "Instalar Skill",
-    "repoUrl": "https://github.com/hebertsb/diagramas-uml-ea"
+    "repoUrl": "https://github.com/hebertsb/diagramas-uml-ea#readme"
   }
 ];
