@@ -26,14 +26,14 @@ const hebert: Developer = {
     alias:      "hebertsb",
     rol:        "Full Stack Developer & Docente Técnico",
     ubicacion:  "Santa Cruz de la Sierra, Bolivia",
-    estudios:   "9° Semestre de Ingeniería Informática — UAGRM",
+    estudios:   "Egresado de Ingeniería Informática — UAGRM",
     experiencia: "3+ Años como Docente de Redes y Computación",
     enfoque:    ["Del código al cable", "Software robusto", "Redes estables y rápidas"],
     disponible: true
 };
 ```
 
-Soy estudiante de último semestre de Ingeniería Informática y Docente Técnico. Me apasiona crear software moderno y la infraestructura física sobre la que corre. Diseño e instalo redes estructuradas, fibra óptica e infraestructura de telecomunicaciones, y al mismo tiempo desarrollo las aplicaciones Full Stack que corren sobre ellas.
+Soy egresado de Ingeniería Informática y Docente Técnico. Me apasiona crear software moderno y la infraestructura física sobre la que corre. Diseño e instalo redes estructuradas, fibra óptica e infraestructura de telecomunicaciones, y al mismo tiempo desarrollo las aplicaciones Full Stack que corren sobre ellas.
 
 ---
 
