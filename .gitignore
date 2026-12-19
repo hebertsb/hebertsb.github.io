@@ -1,8 +1,10 @@
 # Archivos pesados de trabajo y copias de seguridad
 Documento de suarezburgoshebert.docx
+*.mp4
 
-# Documentos personales sensibles (no subir a GitHub)
+# Documentos personales sensibles y copias locales de envío (no subir a GitHub)
 SUAREZ_HEBERT_CI.pdf
+SUAREZ_HEBERT_CV.pdf
 WhatsApp Image*.jpeg
 WhatsApp Image*.jpg
 
